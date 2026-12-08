@@ -6,7 +6,7 @@ services:
   - type: web
     name: cp-sentinel
     runtime: static
-    buildCommand: npm run build
+    buildCommand: npm run build -- --webpack
     staticPublishPath: ./out
     # Optional: Custom domain (configure in dashboard after first deploy)
     # domains:
